@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "stackdrop",
+  "version": "1.0.0",
+  "name": "StackDrop",
+  "description": "Die Drop-Taste wirft immer den ganzen Stack.",
+  "environment": "client",
+  "mixins": ["stackdrop.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "java": ">=25"
+  }
+}
